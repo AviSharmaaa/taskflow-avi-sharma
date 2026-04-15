@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.github
+.env
+.env.local
+.vscode
+.idea
+npm-debug.log*
+*.log
+README.md
+TaskFlow-Readme.md
